@@ -1,0 +1,34 @@
+# Ignore Month directories (old structure)
+Month-*/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore backup files
+*.bak
+*.backup
+
+# Ignore virtual environment
+.venv/
+venv/
+env/
+
+# Ignore reports directory (generated files)
+reports/
+
+# But keep the structure
+!reports/.gitkeep
