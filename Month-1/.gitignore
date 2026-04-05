@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+*.pyc
+data/expenses_backup.csv
+reports/*.txt
