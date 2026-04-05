@@ -88,3 +88,12 @@ def generate_chart(expenses):
         bar = '*' * int((amt / max_amt) * 20) if max_amt > 0 else ''
         chart += f"{cat:15}: {bar} ₹{amt:.2f}\n"
     return chart
+
+def search_expenses(expenses, query):
+    """Search expenses by description or category."""
+    query_lower = query.lower()
+    results = []
+    for e in expenses:
+        if query_lower in e.description.lower() or query_lower in e.category.lower():
+            results.append(e)
+    return results
