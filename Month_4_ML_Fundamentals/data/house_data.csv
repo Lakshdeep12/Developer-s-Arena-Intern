@@ -1,0 +1,1001 @@
+area,bedrooms,bathrooms,age,location,property_type,price
+1660,2,2,21,Suburbs,Townhouse,10219000.0
+4572,5,4,39,Downtown,Villa,44226000.0
+3892,1,2,20,Rural,Penthouse,16208000.0
+1266,1,4,37,Suburbs,Penthouse,7986000.000000001
+4244,1,4,19,City Center,Townhouse,33495000.0
+3971,1,4,28,City Center,Penthouse,31312500.0
+3719,1,2,3,Coastal,Apartment,31304000.0
+930,5,4,6,Downtown,Villa,12042000.0
+2485,3,3,27,Coastal,Villa,21928000.0
+1569,2,1,27,Coastal,Penthouse,13800000.0
+3191,1,1,3,Coastal,Penthouse,26840000.0
+3233,3,4,21,City Center,Apartment,26482500.0
+1984,3,1,11,City Center,Townhouse,16590000.0
+4185,2,2,44,Coastal,Penthouse,34696000.0
+4917,5,2,2,City Center,Penthouse,39547500.0
+3704,4,1,21,Downtown,Penthouse,35568000.0
+1274,4,2,43,Coastal,Penthouse,12064000.0
+1882,3,1,1,City Center,Villa,15975000.0
+3358,2,1,23,Suburbs,Penthouse,19371000.0
+2847,4,1,33,Coastal,Villa,24568000.0
+3547,3,4,26,Coastal,Penthouse,30680000.0
+1775,5,1,40,Downtown,Townhouse,18225000.0
+2606,4,4,0,Rural,Apartment,11944000.0
+989,3,1,7,Rural,Townhouse,4900000.0
+3534,3,1,22,Downtown,Penthouse,33660000.0
+3805,1,1,37,Downtown,Penthouse,35109000.0
+2699,5,2,5,Downtown,Penthouse,27441000.0
+2067,1,4,21,Rural,Townhouse,9140000.0
+2328,2,4,24,Downtown,Penthouse,23220000.0
+4002,1,1,17,City Center,Townhouse,31035000.0
+4356,1,1,16,Coastal,Villa,35952000.0
+4690,4,2,11,Coastal,Apartment,39904000.0
+1446,3,2,5,Suburbs,Apartment,9438000.0
+3688,5,2,25,Suburbs,Townhouse,21989000.0
+3235,1,4,26,Coastal,Villa,27544000.0
+1400,5,4,7,City Center,Townhouse,13545000.0
+3163,1,4,18,Rural,Villa,13548000.0
+2861,2,1,41,Rural,Penthouse,11956000.0
+1041,1,4,0,City Center,Villa,9757500.0
+2841,4,3,28,Rural,Villa,12540000.0
+3624,3,3,44,Downtown,Villa,34614000.0
+3412,2,2,48,Coastal,Apartment,28448000.0
+2163,1,4,34,Coastal,Villa,18840000.0
+2278,5,3,39,City Center,Penthouse,19425000.0
+3356,2,2,13,Rural,Penthouse,14280000.0
+1575,2,4,34,Suburbs,Penthouse,9938500.0
+4814,1,1,47,Suburbs,Villa,26895000.000000004
+834,2,3,44,Rural,Townhouse,4064000.0
+3952,5,1,19,Suburbs,Townhouse,23342000.000000004
+2755,2,4,48,City Center,Penthouse,22192500.0
+2385,5,3,12,City Center,Apartment,20632500.0
+4743,1,4,37,Rural,Townhouse,19716000.0
+3873,3,1,48,Suburbs,Villa,22148500.0
+1821,2,3,45,City Center,Townhouse,15007500.0
+4261,3,1,48,City Center,Penthouse,33112500.0
+3413,5,4,7,Downtown,Apartment,34371000.0
+4643,2,4,42,Downtown,Townhouse,43731000.0
+2300,4,1,19,City Center,Townhouse,19140000.0
+961,3,3,32,Rural,Penthouse,4828000.0
+2781,2,1,25,Coastal,Apartment,23528000.0
+1795,3,4,38,Coastal,Apartment,16472000.0
+4142,2,1,20,City Center,Penthouse,32340000.0
+4598,1,4,48,City Center,Villa,35715000.0
+2075,3,1,41,City Center,Townhouse,16822500.0
+1816,4,3,42,Rural,Villa,8328000.0
+1137,4,3,40,Downtown,Townhouse,12663000.0
+1678,5,1,8,City Center,Townhouse,14940000.0
+1876,2,1,23,City Center,Villa,15300000.0
+4793,3,3,36,Suburbs,Penthouse,27670500.000000004
+1179,5,4,48,Rural,Penthouse,6012000.0
+1292,3,3,40,City Center,Townhouse,11415000.0
+2862,2,4,16,Suburbs,Penthouse,17215000.0
+4684,4,1,23,Coastal,Townhouse,39424000.0
+864,1,1,20,City Center,Penthouse,7455000.0
+3368,4,4,38,City Center,Townhouse,27540000.0
+2827,5,1,40,Suburbs,Penthouse,16923500.0
+3495,1,4,38,Rural,Apartment,14716000.0
+2295,5,2,12,City Center,Villa,19732500.0
+1191,2,3,10,Coastal,Apartment,11528000.0
+4361,1,2,45,City Center,Villa,33532500.0
+3078,5,4,18,Coastal,Villa,27696000.0
+3899,2,3,10,Downtown,Townhouse,37341000.0
+1000,4,4,12,Downtown,Villa,12204000.0
+3904,2,3,45,Coastal,Apartment,32672000.0
+3254,3,3,44,Rural,Apartment,13904000.0
+4445,2,3,0,City Center,Penthouse,35362500.0
+1604,2,3,39,City Center,Apartment,13470000.0
+3531,3,4,43,Downtown,Penthouse,34065000.0
+3573,5,3,18,Coastal,Villa,31416000.0
+2370,5,3,11,City Center,Apartment,20535000.0
+3490,2,2,7,City Center,Villa,27870000.0
+4640,3,1,7,Rural,Apartment,19504000.0
+1828,3,1,44,Suburbs,Apartment,10945000.0
+1302,4,2,11,Downtown,Penthouse,14400000.0
+1670,5,2,47,Downtown,Villa,17424000.0
+1006,1,4,32,Suburbs,Apartment,6611000.000000001
+2284,5,4,44,City Center,Townhouse,19620000.0
+1663,5,4,25,Rural,Villa,8132000.0
+3590,4,2,38,Rural,Villa,15336000.0
+1363,1,2,27,Downtown,Villa,13581000.0
+4991,4,3,4,Rural,Penthouse,21332000.0
+2557,1,4,7,Suburbs,Townhouse,15416500.000000002
+2478,2,4,24,City Center,Villa,20475000.0
+4042,1,4,26,Suburbs,Apartment,23375000.000000004
+1859,4,1,45,Coastal,Apartment,16472000.0
+2522,5,3,22,Downtown,Penthouse,25812000.0
+4114,1,4,29,Rural,Apartment,17264000.0
+3957,1,4,44,Coastal,Villa,33032000.0
+3425,3,4,46,Rural,Apartment,14692000.0
+3529,5,1,22,City Center,Villa,28612500.0
+2397,2,1,48,City Center,Apartment,18832500.0
+3860,4,2,46,City Center,Townhouse,30660000.0
+3493,2,3,19,Rural,Penthouse,14900000.0
+4427,5,2,17,Coastal,Penthouse,38024000.0
+2163,1,3,17,City Center,Townhouse,17692500.0
+2781,1,1,1,Coastal,Townhouse,23592000.0
+2463,5,4,3,Rural,Penthouse,11508000.0
+2329,1,2,29,Coastal,Townhouse,19768000.0
+2838,1,4,32,Rural,Villa,12136000.0
+4102,1,2,35,Rural,Apartment,16928000.0
+3037,4,1,17,Downtown,Penthouse,29637000.0
+2106,4,1,36,Rural,Townhouse,9296000.0
+4829,3,1,18,Rural,Villa,20172000.0
+3475,2,2,46,Suburbs,Penthouse,19926500.0
+2082,5,3,27,City Center,Townhouse,18135000.0
+1509,5,2,39,Downtown,Penthouse,16119000.0
+4548,5,3,19,Downtown,Townhouse,44100000.0
+1463,3,2,48,Downtown,Penthouse,14823000.0
+2798,4,2,32,Suburbs,Villa,16797000.0
+4245,3,1,11,Rural,Villa,17892000.0
+4543,5,4,14,City Center,Apartment,37012500.0
+2295,2,4,40,Coastal,Penthouse,20120000.0
+4104,1,3,38,Rural,Apartment,17032000.0
+4563,4,4,1,Suburbs,Penthouse,27175500.000000004
+2653,4,2,28,Rural,Townhouse,11668000.0
+2091,3,2,40,Rural,Townhouse,9164000.0
+4381,4,1,9,Suburbs,Apartment,25591500.000000004
+4257,5,1,1,Downtown,Penthouse,41265000.0
+2436,5,4,10,Downtown,Apartment,25524000.0
+4496,3,3,12,City Center,Villa,35865000.0
+3799,5,4,9,City Center,Apartment,31507500.0
+3952,2,4,13,Downtown,Apartment,38034000.0
+1498,3,4,17,Coastal,Townhouse,14432000.0
+2960,2,4,8,Rural,Apartment,12976000.0
+4897,1,2,38,Coastal,Penthouse,40168000.0
+1654,2,3,27,Rural,Townhouse,7480000.0
+4274,1,2,2,Downtown,Apartment,40230000.0
+2507,1,3,19,City Center,Villa,20242500.0
+3577,2,1,5,City Center,Apartment,28327500.0
+2533,3,4,26,Coastal,Apartment,22568000.0
+4310,5,2,1,City Center,Apartment,35010000.0
+1002,5,3,28,Downtown,Townhouse,12024000.0
+4055,1,1,37,Coastal,Penthouse,33208000.0
+1566,1,1,2,Rural,Villa,6928000.0
+3127,3,4,15,City Center,Apartment,25777500.0
+3731,4,3,29,Suburbs,Penthouse,22126500.0
+997,2,2,39,City Center,Penthouse,8692500.0
+2730,1,4,1,Rural,Townhouse,11952000.0
+4382,5,2,16,Coastal,Villa,37680000.0
+1408,3,1,40,Rural,Townhouse,6312000.0
+4072,2,2,11,Suburbs,Penthouse,23595000.000000004
+1947,3,2,34,Downtown,Penthouse,19431000.0
+4197,2,4,42,City Center,Penthouse,33097500.0
+3311,2,2,0,Coastal,Townhouse,28408000.0
+2594,1,4,44,Downtown,Villa,24894000.0
+1459,3,1,14,Rural,Apartment,6724000.0
+3611,3,4,25,Coastal,Townhouse,31208000.0
+2169,5,4,36,Downtown,Penthouse,22653000.0
+2786,5,3,20,Coastal,Townhouse,25088000.0
+946,1,2,48,Suburbs,Penthouse,5775000.000000001
+4019,1,1,30,Suburbs,Apartment,22709500.0
+3711,4,4,24,City Center,Apartment,30322500.0
+2534,5,1,22,City Center,Villa,21150000.0
+2643,2,3,23,Suburbs,Penthouse,15768500.000000002
+1288,3,2,37,Coastal,Villa,11952000.0
+3776,1,4,27,Suburbs,Villa,21901000.0
+2759,3,2,20,City Center,Apartment,22492500.0
+3185,3,3,42,Suburbs,Townhouse,18760500.0
+3719,4,3,17,Suburbs,Townhouse,22192500.0
+2602,5,1,35,Coastal,Villa,22896000.0
+4861,1,4,34,Downtown,Apartment,45477000.0
+4169,3,1,44,City Center,Penthouse,32482500.0
+1062,1,3,8,Coastal,Townhouse,10208000.0
+1423,2,2,37,Suburbs,Villa,8739500.0
+1816,4,1,29,Suburbs,Townhouse,11264000.0
+4443,2,1,43,Downtown,Townhouse,41103000.0
+2849,1,2,33,City Center,Penthouse,22372500.0
+4523,1,1,31,City Center,Apartment,34732500.0
+3908,5,2,2,Rural,Penthouse,17056000.0
+4890,3,4,2,City Center,Apartment,39195000.0
+2856,3,2,27,Downtown,Townhouse,27738000.0
+3970,2,4,43,Rural,Villa,16736000.0
+2482,4,2,14,Rural,Penthouse,11096000.0
+3055,3,3,40,Suburbs,Apartment,18067500.0
+1954,5,3,22,Suburbs,Townhouse,12650000.000000002
+3991,2,4,39,City Center,Apartment,31597500.0
+2496,2,4,10,Rural,Apartment,11104000.0
+4791,5,3,47,Suburbs,Apartment,27978500.000000004
+2448,4,4,31,Downtown,Townhouse,24894000.0
+2245,5,2,35,Suburbs,Villa,13942500.000000002
+4999,4,2,32,Suburbs,Villa,28902500.000000004
+4723,5,3,23,Rural,Villa,20268000.0
+1053,5,1,38,Rural,Apartment,5228000.0
+3983,1,2,33,Coastal,Townhouse,32936000.0
+3357,2,4,27,Downtown,Apartment,32427000.0
+898,5,1,36,Rural,Villa,4624000.0
+3000,5,1,6,City Center,Villa,24885000.0
+3761,3,2,3,Downtown,Townhouse,36315000.0
+4577,2,2,36,Downtown,Apartment,42705000.0
+3669,3,1,0,Rural,Penthouse,15676000.0
+4034,2,1,0,Downtown,Penthouse,38196000.0
+4591,3,3,46,Rural,Villa,19236000.0
+1756,5,4,19,Suburbs,Townhouse,11759000.000000002
+4867,5,3,18,Coastal,Apartment,41768000.0
+960,1,2,28,Suburbs,Apartment,6072000.000000001
+2100,3,3,9,Rural,Villa,9568000.0
+4787,4,3,17,Rural,Villa,20412000.0
+2327,1,3,27,Suburbs,Apartment,13766500.000000002
+2018,3,3,34,City Center,Apartment,16950000.0
+3904,3,4,42,City Center,Villa,31200000.0
+3535,1,4,46,City Center,Apartment,27772500.0
+1754,5,1,30,Rural,Penthouse,8096000.0
+4246,3,2,26,Downtown,Villa,40266000.0
+1845,5,3,10,Rural,Apartment,8860000.0
+2493,1,1,48,Downtown,Villa,23103000.0
+4236,5,1,48,Suburbs,Townhouse,24585000.000000004
+1362,2,1,37,Coastal,Villa,11984000.0
+3285,4,4,4,Downtown,Villa,32913000.0
+4154,3,3,7,City Center,Townhouse,33375000.0
+1025,4,3,33,Rural,Penthouse,5236000.0
+1759,5,2,47,Suburbs,Apartment,11137500.0
+3867,3,3,11,City Center,Townhouse,31162500.0
+1615,5,3,37,Suburbs,Villa,10620500.0
+3920,2,1,0,Coastal,Apartment,33040000.0
+816,1,2,30,Rural,Townhouse,3824000.0
+2043,3,3,3,Rural,Apartment,9388000.0
+3005,2,4,48,Coastal,Apartment,25672000.0
+3324,2,3,44,Rural,Townhouse,14024000.0
+1869,3,1,49,Downtown,Apartment,18189000.0
+4244,5,4,4,Suburbs,Penthouse,25608000.000000004
+3365,2,1,29,City Center,Townhouse,26377500.0
+1860,4,3,23,Coastal,Penthouse,17312000.0
+3127,2,4,2,Downtown,Villa,30807000.0
+4220,5,2,10,City Center,Apartment,34200000.0
+1101,5,2,44,City Center,Villa,10297500.0
+1406,4,4,3,Coastal,Villa,14240000.0
+3970,2,4,25,Downtown,Apartment,37980000.0
+1499,5,1,26,City Center,Townhouse,13327500.0
+1939,3,4,45,City Center,Apartment,16417500.0
+990,1,1,42,Downtown,Villa,9684000.0
+3100,1,3,26,Rural,Villa,13112000.0
+1780,1,1,41,City Center,Townhouse,14010000.0
+3775,2,4,49,Suburbs,Apartment,21873500.0
+1984,4,4,5,Downtown,Villa,21186000.0
+4127,5,3,14,City Center,Penthouse,33667500.0
+4194,3,4,29,Coastal,Villa,35808000.0
+927,3,4,41,Suburbs,Villa,6517500.000000001
+2865,2,2,36,City Center,Townhouse,22747500.0
+2616,1,2,36,Suburbs,Penthouse,15092000.000000002
+1369,2,3,41,Suburbs,Villa,8563500.0
+2695,4,1,36,Rural,Villa,11652000.0
+3533,4,2,34,Suburbs,Penthouse,20817500.0
+4663,5,1,22,Rural,Apartment,19796000.0
+4814,5,4,5,Downtown,Apartment,47016000.0
+3701,4,2,3,Rural,Villa,16060000.0
+2486,4,3,17,Coastal,Villa,22416000.0
+3809,4,3,8,City Center,Apartment,31072500.0
+954,2,3,48,Downtown,Townhouse,10152000.0
+3337,4,2,28,Downtown,Penthouse,32409000.0
+2209,3,1,12,Coastal,Penthouse,19480000.0
+4857,1,4,46,Rural,Townhouse,20100000.0
+1584,4,1,16,City Center,Townhouse,13815000.0
+3975,1,1,44,Rural,Townhouse,16228000.0
+3606,2,4,31,Suburbs,Townhouse,21142000.0
+1337,1,4,47,Rural,Townhouse,6012000.0
+2641,2,2,21,Downtown,Townhouse,25551000.0
+3255,3,2,3,City Center,Penthouse,26467500.0
+1324,2,2,4,Rural,Townhouse,6224000.0
+3750,2,2,36,City Center,Apartment,29385000.0
+4931,5,2,40,City Center,Townhouse,39082500.0
+4915,4,4,48,Suburbs,Townhouse,28594500.000000004
+3168,4,1,12,Suburbs,Penthouse,18887000.0
+4647,3,2,33,Downtown,Penthouse,43749000.0
+3501,3,2,44,Coastal,Townhouse,29544000.0
+1771,4,1,21,City Center,Penthouse,15142500.0
+1966,5,2,22,Coastal,Villa,18256000.0
+3574,4,1,2,Downtown,Penthouse,34740000.0
+2782,5,1,41,City Center,Penthouse,22725000.0
+1653,3,4,33,City Center,Penthouse,14452500.0
+4946,1,3,31,Coastal,Penthouse,40912000.0
+4536,3,4,44,Rural,Apartment,19152000.0
+4569,3,3,48,Suburbs,Apartment,26306500.000000004
+1374,2,3,20,Rural,Apartment,6416000.0
+4061,2,3,45,Coastal,Townhouse,33928000.0
+1948,2,2,43,Suburbs,Townhouse,11561000.000000002
+2515,2,4,20,Rural,Villa,11100000.0
+4654,5,3,43,Suburbs,Apartment,27269000.000000004
+3291,4,1,10,City Center,Townhouse,26707500.0
+3460,1,2,38,Rural,Penthouse,14336000.0
+3924,3,4,3,Suburbs,Penthouse,23419000.000000004
+3851,5,3,0,Suburbs,Apartment,23325500.000000004
+804,1,1,27,Suburbs,Villa,5060000.0
+1676,5,4,23,Rural,Villa,8200000.0
+1791,5,4,34,Downtown,Penthouse,19287000.0
+4942,3,2,12,Rural,Villa,20792000.0
+1435,4,4,46,Coastal,Apartment,13784000.0
+2493,2,2,33,Rural,Penthouse,10668000.0
+2482,4,3,10,Suburbs,Townhouse,15466000.000000002
+919,3,2,35,City Center,Townhouse,8467500.0
+1630,3,1,16,Rural,Villa,7392000.0
+4475,3,2,34,Rural,Penthouse,18748000.0
+2169,1,1,17,Suburbs,Penthouse,12677500.000000002
+1540,4,2,39,City Center,Townhouse,13365000.0
+916,4,4,21,City Center,Penthouse,9405000.0
+3638,5,3,23,Coastal,Penthouse,31856000.0
+1950,5,1,18,Rural,Penthouse,8976000.0
+2731,5,2,36,City Center,Villa,22642500.0
+1812,3,2,38,City Center,Penthouse,15120000.0
+2464,4,2,20,Downtown,Apartment,24696000.0
+1881,3,4,7,Downtown,Villa,19863000.0
+1312,1,4,27,City Center,Penthouse,11385000.0
+3649,5,1,4,Coastal,Penthouse,31768000.0
+1359,3,1,16,City Center,Apartment,11827500.0
+4472,3,4,36,Suburbs,Villa,26070000.000000004
+4143,1,1,35,Rural,Townhouse,16972000.0
+4870,2,3,18,Coastal,Townhouse,40832000.0
+2270,4,3,26,Suburbs,Villa,14124000.000000002
+1380,2,4,33,Coastal,Penthouse,12912000.0
+3094,5,1,10,Suburbs,Penthouse,18722000.0
+3947,3,2,44,Rural,Townhouse,16556000.0
+2479,1,3,46,Rural,Townhouse,10468000.0
+4306,1,4,11,Downtown,Townhouse,40896000.0
+3544,4,1,20,Suburbs,Apartment,20867000.0
+4156,2,4,10,Downtown,Townhouse,39924000.0
+4845,4,2,38,Suburbs,Apartment,27989500.000000004
+2043,3,3,27,Downtown,Villa,20691000.0
+3918,4,4,4,Rural,Penthouse,17160000.0
+2941,1,4,16,Coastal,Townhouse,25352000.0
+3859,1,4,19,Downtown,Penthouse,36729000.0
+3759,5,2,40,Suburbs,Penthouse,22214500.0
+3065,5,4,45,Suburbs,Townhouse,18672500.0
+3279,3,2,11,Rural,Townhouse,14148000.0
+2435,2,2,5,Suburbs,Villa,14657500.000000002
+2557,4,2,16,City Center,Apartment,21337500.0
+2870,3,3,18,Coastal,Apartment,25152000.0
+3649,5,3,25,Downtown,Penthouse,35901000.0
+4051,4,4,47,Coastal,Townhouse,34696000.0
+4530,5,4,43,Rural,Villa,19456000.0
+3289,4,3,43,Downtown,Villa,31977000.0
+2431,2,1,31,Downtown,Villa,23211000.0
+3616,3,3,5,City Center,Villa,29370000.0
+1815,4,2,35,Rural,Villa,8260000.0
+2148,1,3,37,Suburbs,Apartment,12672000.000000002
+3887,1,2,10,City Center,Apartment,30502500.0
+3639,4,4,32,City Center,Apartment,29662500.0
+1135,4,1,23,Coastal,Townhouse,11032000.0
+1695,4,4,22,Coastal,Penthouse,16248000.0
+4346,1,2,14,Coastal,Villa,36144000.0
+1651,1,2,26,City Center,Townhouse,13492500.0
+2487,4,2,10,Suburbs,Villa,15328500.000000002
+2731,5,1,49,Downtown,Apartment,26667000.0
+4546,5,3,16,Coastal,Townhouse,39232000.0
+3227,2,4,13,Suburbs,Apartment,19255500.0
+2368,3,4,26,Rural,Villa,10624000.0
+4800,5,3,17,Coastal,Villa,41248000.0
+3538,1,4,27,Downtown,Penthouse,33696000.0
+4298,5,1,46,Rural,Villa,18144000.0
+4713,2,4,46,Rural,Apartment,19684000.0
+1866,2,2,3,Downtown,Villa,18900000.0
+3244,3,3,6,Coastal,Penthouse,28336000.0
+4907,5,1,44,City Center,Penthouse,38617500.0
+4173,1,3,34,Downtown,Apartment,39015000.0
+4769,1,1,47,Downtown,Townhouse,43605000.0
+3346,4,2,8,Downtown,Villa,32850000.0
+1553,1,3,7,Rural,Penthouse,7076000.0
+2882,3,4,44,Suburbs,Villa,17237000.0
+3574,3,1,16,City Center,Villa,28440000.0
+3696,1,3,16,Coastal,Townhouse,31152000.0
+4985,1,4,48,Coastal,Penthouse,41192000.0
+1575,4,3,32,Suburbs,Villa,10235500.0
+2425,1,3,31,Downtown,Penthouse,23337000.0
+3869,4,3,7,City Center,Apartment,31537500.0
+1217,4,1,18,Coastal,Apartment,11768000.0
+914,1,4,37,Coastal,Villa,8800000.0
+1416,2,2,2,Downtown,Penthouse,14868000.0
+4774,2,1,4,Suburbs,Villa,27368000.000000004
+4067,4,1,12,City Center,Penthouse,32497500.0
+1625,1,1,46,Suburbs,Penthouse,9366500.0
+2316,2,2,45,Suburbs,Townhouse,13563000.000000002
+3946,1,4,30,City Center,Townhouse,31095000.0
+1212,1,4,15,City Center,Townhouse,10815000.0
+1528,1,4,49,Coastal,Villa,13520000.0
+4148,5,3,31,Coastal,Townhouse,35808000.0
+3608,1,3,21,City Center,Townhouse,28470000.0
+1475,5,3,28,Rural,Apartment,7236000.0
+4265,4,2,21,Coastal,Penthouse,36344000.0
+3304,2,3,42,Rural,Penthouse,13960000.0
+3767,2,2,2,City Center,Townhouse,30022500.0
+3586,2,4,9,Coastal,Penthouse,30944000.0
+1922,2,3,41,Suburbs,Apartment,11605000.000000002
+4879,2,3,20,City Center,Apartment,38317500.0
+2371,2,1,15,Downtown,Townhouse,22959000.0
+2943,2,2,11,Rural,Apartment,12644000.0
+2487,4,4,1,City Center,Penthouse,21487500.0
+4932,1,1,40,City Center,Villa,37665000.0
+4651,3,1,23,Coastal,Penthouse,38840000.0
+4240,5,4,34,Coastal,Villa,36736000.0
+4566,3,1,29,Coastal,Townhouse,38064000.0
+3126,3,2,29,Downtown,Villa,30132000.0
+3714,1,2,46,Coastal,Apartment,30576000.0
+4752,1,3,34,City Center,Penthouse,36855000.0
+1395,1,1,18,Coastal,Villa,12232000.0
+1528,2,3,49,Suburbs,Penthouse,9350000.0
+2165,4,1,7,Coastal,Townhouse,19528000.0
+1498,2,2,25,Downtown,Townhouse,15192000.0
+1195,4,2,48,Suburbs,Apartment,7804500.000000001
+4971,4,2,39,City Center,Townhouse,39097500.0
+3302,3,1,6,City Center,Villa,26550000.0
+2619,3,2,29,Rural,Townhouse,11364000.0
+1517,4,1,6,Suburbs,Apartment,9872500.0
+3582,4,3,2,Rural,Penthouse,15712000.0
+4377,2,1,0,Suburbs,Penthouse,25228500.000000004
+943,2,3,35,Suburbs,Townhouse,6286500.000000001
+3940,3,1,24,Downtown,Villa,37278000.0
+3738,1,3,36,Rural,Apartment,15584000.0
+4436,4,2,0,Downtown,Villa,42804000.0
+4022,2,3,14,Suburbs,Apartment,23452000.000000004
+1967,3,2,36,City Center,Townhouse,16312500.0
+3416,2,2,12,Suburbs,Apartment,19976000.0
+1862,4,3,39,Downtown,Apartment,19206000.0
+2956,4,1,7,Rural,Townhouse,12928000.0
+3782,5,1,4,Rural,Villa,16416000.0
+4094,1,4,8,Downtown,Townhouse,39042000.0
+1956,5,1,0,Rural,Apartment,9144000.0
+1532,3,4,35,Coastal,Townhouse,14416000.0
+1753,2,1,34,City Center,Apartment,14212500.0
+3339,3,1,1,City Center,Townhouse,26902500.0
+4124,4,2,39,City Center,Penthouse,32745000.0
+4101,5,4,22,Rural,Penthouse,17908000.0
+2342,5,1,8,Rural,Townhouse,10624000.0
+1991,5,4,33,Suburbs,Villa,12897500.000000002
+3793,3,2,45,Suburbs,Apartment,21906500.0
+3481,4,2,13,City Center,Penthouse,28312500.0
+2017,2,4,3,Coastal,Villa,18488000.0
+2340,2,2,29,Suburbs,Apartment,13871000.000000002
+4036,3,3,30,Suburbs,Penthouse,23573000.000000004
+3186,5,3,37,Rural,Penthouse,14008000.0
+4519,1,2,10,Coastal,Townhouse,37592000.0
+2188,3,3,34,City Center,Apartment,18225000.0
+2656,3,1,7,Suburbs,Villa,15906000.000000002
+2165,4,4,2,Coastal,Villa,20328000.0
+1299,2,1,13,Coastal,Villa,11864000.0
+2480,3,4,12,City Center,Apartment,20970000.0
+1310,3,2,44,Coastal,Villa,12016000.0
+2124,5,1,31,Coastal,Villa,19136000.0
+1955,5,2,33,Coastal,Villa,17992000.0
+2627,1,2,44,Suburbs,Townhouse,15064500.000000002
+3941,4,4,18,City Center,Townhouse,32137500.0
+4286,1,4,37,Coastal,Apartment,35776000.0
+2610,5,4,15,Coastal,Apartment,24000000.0
+3723,2,1,1,Suburbs,Villa,21620500.0
+3014,5,3,39,City Center,Townhouse,24945000.0
+4986,4,4,16,Rural,Penthouse,21336000.0
+1513,5,4,33,Suburbs,Penthouse,10268500.0
+4402,4,1,41,City Center,Villa,34575000.0
+4934,4,4,15,Coastal,Villa,42272000.0
+4322,4,1,37,City Center,Townhouse,34035000.0
+2043,4,2,1,City Center,Townhouse,17707500.0
+4509,4,4,1,City Center,Townhouse,36652500.0
+1881,2,4,25,Rural,Apartment,8524000.0
+1255,1,2,12,City Center,Apartment,10732500.0
+1694,3,2,46,Rural,Villa,7528000.0
+2184,1,2,30,Coastal,Apartment,18592000.0
+2758,4,4,33,Rural,Townhouse,12288000.0
+3872,2,3,38,Coastal,Townhouse,32528000.0
+2796,5,3,2,Coastal,Apartment,25456000.0
+1304,2,3,7,Rural,Penthouse,6240000.0
+2014,4,4,22,Suburbs,Villa,12925000.000000002
+2331,2,2,13,Downtown,Penthouse,22905000.0
+4240,2,4,26,City Center,Villa,33660000.0
+1623,4,2,28,Downtown,Penthouse,16983000.0
+1728,2,4,38,City Center,Apartment,14640000.0
+933,3,4,38,City Center,Villa,8977500.0
+2905,3,2,0,Coastal,Villa,25480000.0
+4427,2,3,16,City Center,Villa,34987500.0
+2652,5,2,40,City Center,Townhouse,21990000.0
+4975,4,1,29,Rural,Townhouse,20828000.0
+3733,3,1,12,Downtown,Penthouse,35631000.0
+4084,5,2,20,Rural,Apartment,17616000.0
+3611,2,4,18,City Center,Townhouse,29062500.0
+2050,5,1,18,Coastal,Villa,18752000.0
+4312,1,1,24,Rural,Townhouse,17736000.0
+2056,3,4,21,Rural,Apartment,9416000.0
+4176,2,4,30,Suburbs,Townhouse,24288000.000000004
+4286,4,3,16,City Center,Villa,34530000.0
+4384,2,4,22,Coastal,Penthouse,37120000.0
+2196,4,2,31,Rural,Villa,9816000.0
+4437,2,2,9,Rural,Apartment,18636000.0
+4130,5,3,9,Coastal,Penthouse,36016000.0
+3503,5,1,35,City Center,Townhouse,28222500.0
+1270,5,1,7,Suburbs,Townhouse,8723000.0
+2153,1,4,19,Rural,Townhouse,9500000.0
+3583,4,2,31,Suburbs,Penthouse,21125500.0
+3631,5,1,49,Downtown,Villa,34767000.0
+1157,1,3,13,City Center,Penthouse,10207500.0
+3819,4,3,49,Downtown,Penthouse,36639000.0
+1467,2,2,27,Downtown,Apartment,14877000.0
+1945,1,3,45,Downtown,Penthouse,18765000.0
+4985,3,3,23,City Center,Townhouse,39367500.0
+4519,1,2,14,City Center,Villa,35182500.0
+3545,1,4,21,Coastal,Villa,30104000.0
+1339,4,4,29,Suburbs,Villa,9135500.0
+3579,2,3,3,Suburbs,Townhouse,21136500.0
+4936,3,4,12,Coastal,Townhouse,42016000.0
+4575,5,4,22,Coastal,Townhouse,39608000.0
+3308,5,3,7,Downtown,Townhouse,33156000.0
+3579,1,4,17,Coastal,Townhouse,30440000.0
+1724,4,3,11,Rural,Penthouse,8208000.0
+3756,4,1,30,Suburbs,Townhouse,21923000.0
+2381,5,2,13,Coastal,Townhouse,21720000.0
+4124,3,2,33,Rural,Townhouse,17352000.0
+1055,2,4,17,Rural,Townhouse,5284000.0
+2638,3,4,33,Rural,Villa,11648000.0
+2744,2,4,10,Rural,Townhouse,12096000.0
+809,5,2,40,Downtown,Penthouse,9801000.0
+3671,2,1,11,Rural,Penthouse,15436000.0
+1597,4,1,48,Downtown,Penthouse,16119000.0
+1815,1,2,14,Downtown,Apartment,17883000.0
+2624,1,1,30,Rural,Villa,10936000.0
+3936,5,2,48,Suburbs,Townhouse,23100000.000000004
+2993,4,1,28,Rural,Apartment,12908000.0
+1023,3,3,25,Rural,Townhouse,5132000.0
+4958,4,3,17,Rural,Apartment,21096000.0
+4725,1,2,31,Suburbs,Apartment,26746500.000000004
+4800,1,1,21,City Center,Penthouse,36960000.0
+2433,4,4,37,City Center,Penthouse,20542500.0
+2952,4,1,16,Downtown,Apartment,28890000.0
+1310,1,3,22,Downtown,Penthouse,13464000.0
+1184,3,3,23,Suburbs,Apartment,7964000.000000001
+1204,5,1,49,Coastal,Villa,11488000.0
+2800,5,1,7,City Center,Penthouse,23370000.0
+3556,4,4,40,Downtown,Penthouse,34704000.0
+2468,5,4,5,City Center,Penthouse,21585000.0
+2260,1,1,4,Suburbs,Villa,13321000.000000002
+4436,1,1,43,Suburbs,Apartment,24860000.000000004
+3524,4,1,28,Coastal,Townhouse,30064000.0
+4978,4,1,27,Coastal,Penthouse,41712000.0
+2848,4,2,10,Suburbs,Apartment,17314000.0
+4946,3,1,0,Downtown,Villa,46764000.0
+1516,5,4,42,City Center,Townhouse,13890000.0
+2623,4,3,18,Rural,Penthouse,11748000.0
+2881,2,2,8,Coastal,Villa,24840000.0
+4219,2,1,26,Rural,Villa,17508000.0
+2374,1,3,33,Downtown,Townhouse,22842000.0
+1049,5,2,43,Coastal,Apartment,10584000.0
+1473,4,3,3,Rural,Penthouse,7268000.0
+2965,2,1,35,Downtown,Penthouse,27945000.0
+1570,5,1,17,City Center,Apartment,13995000.0
+4762,1,4,14,Downtown,Apartment,44946000.0
+2784,3,1,12,Coastal,Apartment,24080000.0
+1877,5,1,18,Suburbs,Townhouse,11940500.000000002
+1035,5,2,48,City Center,Townhouse,9742500.0
+1188,3,4,5,Rural,Penthouse,6072000.0
+3837,5,2,47,Coastal,Townhouse,32824000.0
+2648,1,3,11,Suburbs,Villa,15708000.000000002
+3614,1,1,36,Downtown,Penthouse,33408000.0
+4174,3,3,16,Suburbs,Townhouse,24486000.000000004
+4078,4,2,22,Coastal,Apartment,34832000.0
+2052,2,1,25,Coastal,Villa,17696000.0
+4781,4,1,28,Suburbs,Apartment,27582500.000000004
+2922,5,2,32,Downtown,Penthouse,28962000.0
+2950,2,2,26,Suburbs,Apartment,17259000.0
+2129,3,2,24,Coastal,Townhouse,18888000.0
+2158,3,2,9,Coastal,Townhouse,19360000.0
+3282,2,2,46,Rural,Penthouse,13720000.0
+2817,1,1,22,Rural,Apartment,11772000.0
+2131,2,2,20,City Center,Penthouse,17482500.0
+2158,5,1,20,Coastal,Apartment,19584000.0
+3977,1,1,42,Rural,Villa,16252000.0
+2928,3,2,12,Suburbs,Townhouse,17512000.0
+2980,2,2,36,Downtown,Penthouse,28332000.0
+937,4,4,32,Suburbs,Villa,6891500.000000001
+4272,4,1,23,Downtown,Villa,40644000.0
+3632,5,2,43,Rural,Penthouse,15624000.0
+4379,4,2,10,City Center,Penthouse,35092500.0
+3831,2,2,16,Suburbs,Villa,22214500.0
+4964,2,4,3,Suburbs,Apartment,28919000.000000004
+3393,4,4,46,Suburbs,Villa,20245500.0
+4618,2,3,24,Downtown,Penthouse,43560000.0
+4938,5,1,29,Rural,Villa,20840000.0
+4623,1,3,8,Suburbs,Apartment,26603500.000000004
+4842,5,2,20,Suburbs,Townhouse,28391000.000000004
+2706,5,4,19,City Center,Townhouse,23160000.0
+1560,2,4,18,City Center,Villa,13680000.0
+4245,1,3,18,Rural,Apartment,17756000.0
+1699,2,4,11,Rural,Townhouse,7908000.0
+3747,3,2,36,Coastal,Villa,31640000.0
+2519,2,4,41,City Center,Villa,20527500.0
+1080,2,3,16,Coastal,Apartment,10544000.0
+4066,2,2,36,Downtown,Penthouse,38106000.0
+2687,1,3,47,Coastal,Villa,22584000.0
+4066,2,4,38,Suburbs,Penthouse,23595000.000000004
+1466,1,3,27,Coastal,Penthouse,13136000.0
+4988,4,3,40,Rural,Townhouse,21032000.0
+1471,3,1,34,Downtown,Penthouse,14877000.0
+2769,1,4,46,Suburbs,Apartment,16153500.000000002
+4956,4,4,47,Coastal,Townhouse,41936000.0
+3922,1,3,17,Downtown,Townhouse,37062000.0
+4700,1,1,13,Downtown,Townhouse,43596000.0
+1323,3,4,34,Suburbs,Villa,8772500.0
+3193,5,2,43,Coastal,Villa,27736000.0
+3917,5,3,40,Downtown,Penthouse,38043000.0
+3393,1,4,6,Downtown,Townhouse,32769000.0
+2768,2,2,40,City Center,Townhouse,21960000.0
+2553,4,4,12,Downtown,Apartment,26181000.0
+3096,2,2,17,City Center,Penthouse,24765000.0
+3061,2,3,36,Coastal,Apartment,26072000.0
+3086,1,4,12,Coastal,Penthouse,26576000.0
+3678,1,4,35,Coastal,Penthouse,30944000.0
+4943,1,1,30,Rural,Villa,20212000.0
+4444,1,3,1,Coastal,Villa,37376000.0
+2855,5,2,15,Downtown,Apartment,28665000.0
+2076,1,4,8,Suburbs,Penthouse,12760000.000000002
+3566,5,4,8,City Center,Townhouse,29775000.0
+1102,5,2,37,Rural,Villa,5552000.0
+1438,1,3,10,Coastal,Townhouse,13184000.0
+855,3,1,21,Coastal,Apartment,8504000.0
+1325,4,1,32,Suburbs,Villa,8530500.0
+4923,2,4,35,Suburbs,Villa,28341500.000000004
+2925,5,2,44,Rural,Penthouse,12788000.0
+4087,4,4,22,City Center,Apartment,33172500.0
+1164,3,2,44,Coastal,Penthouse,10848000.0
+2446,2,1,44,Rural,Villa,10272000.0
+1718,2,3,33,Downtown,Apartment,17298000.0
+3597,5,2,8,Downtown,Villa,35469000.0
+2331,1,1,23,Rural,Apartment,9820000.0
+4145,3,4,7,Coastal,Villa,35768000.0
+2706,5,2,6,Rural,Townhouse,12216000.0
+3886,3,3,35,Coastal,Townhouse,33008000.0
+2875,1,4,17,Suburbs,Penthouse,17055500.0
+1513,1,4,2,Rural,Townhouse,7076000.0
+1862,5,1,27,Coastal,Villa,17104000.0
+2776,1,2,5,Rural,Villa,11864000.0
+2096,4,4,43,Rural,Townhouse,9560000.0
+925,2,3,43,Coastal,Penthouse,8872000.0
+4396,5,2,20,Coastal,Townhouse,37728000.0
+4083,3,3,27,City Center,Apartment,32542500.0
+2403,4,4,39,Rural,Apartment,10820000.0
+866,5,3,0,Downtown,Apartment,11304000.0
+1032,1,1,35,Rural,Townhouse,4528000.0
+2956,1,3,20,Rural,Townhouse,12584000.0
+1969,1,2,42,Coastal,Townhouse,16680000.0
+2958,1,3,34,Rural,Apartment,12480000.0
+2293,3,3,12,Rural,Penthouse,10316000.0
+4807,4,1,48,Downtown,Villa,45009000.0
+3272,2,3,9,Coastal,Townhouse,28192000.0
+3460,3,3,43,Rural,Penthouse,14736000.0
+3539,3,4,46,Suburbs,Villa,20828500.0
+2561,2,4,9,City Center,Villa,21322500.0
+4314,2,2,45,Downtown,Villa,40176000.0
+2775,1,4,12,Rural,Penthouse,12044000.0
+3162,3,4,36,Suburbs,Penthouse,18865000.0
+1676,5,4,37,Rural,Apartment,8088000.0
+4612,2,4,23,Rural,Penthouse,19464000.0
+4248,2,1,1,Coastal,Penthouse,35648000.0
+2112,4,4,21,Coastal,Penthouse,19600000.0
+2260,5,1,16,Coastal,Villa,20464000.0
+3509,5,1,35,Suburbs,Townhouse,20729500.0
+3124,2,4,13,Rural,Apartment,13592000.0
+2533,1,3,9,City Center,Townhouse,20587500.0
+2405,4,1,34,Downtown,Townhouse,23643000.0
+3363,5,3,24,Coastal,Penthouse,29640000.0
+4221,2,3,2,Coastal,Apartment,35896000.0
+4317,5,4,46,Rural,Townhouse,18580000.0
+3197,4,2,37,Rural,Townhouse,13772000.0
+4535,4,4,16,Suburbs,Apartment,26856500.000000004
+3670,3,2,11,Suburbs,Penthouse,21604000.0
+1960,2,2,23,Coastal,Townhouse,17232000.0
+1042,4,4,28,Rural,Villa,5464000.0
+3390,3,4,42,City Center,Townhouse,27345000.0
+1863,3,2,24,Downtown,Villa,18855000.0
+3395,5,4,35,Rural,Penthouse,14980000.0
+1719,5,2,25,Rural,Townhouse,8116000.0
+805,3,3,37,Suburbs,Apartment,5725500.0
+1267,5,4,0,Downtown,Apartment,15183000.0
+4970,4,3,19,Coastal,Townhouse,42256000.0
+803,1,1,27,Rural,Penthouse,3676000.0
+1445,4,3,15,Coastal,Penthouse,14120000.0
+917,3,3,46,Rural,Apartment,4540000.0
+3728,3,2,16,Coastal,Townhouse,31808000.0
+3351,4,3,39,Downtown,Penthouse,32607000.0
+1646,5,4,27,Suburbs,Apartment,11066000.0
+3562,5,2,11,Downtown,Villa,35100000.0
+1941,3,1,26,City Center,Townhouse,16042500.0
+2610,2,4,41,Suburbs,Villa,15554000.000000002
+1523,5,1,46,Downtown,Villa,15849000.0
+1024,4,3,29,City Center,Penthouse,9870000.0
+2848,5,4,40,Rural,Penthouse,12752000.0
+2373,4,4,33,Rural,Penthouse,10748000.0
+2628,3,1,36,Coastal,Townhouse,22448000.0
+2717,5,4,5,Suburbs,Villa,17198500.0
+2826,4,4,6,Rural,Townhouse,12776000.0
+4544,3,4,31,Suburbs,Penthouse,26521000.000000004
+1701,2,3,31,Rural,Villa,7636000.0
+2839,4,1,24,Coastal,Townhouse,24648000.0
+809,2,4,32,Downtown,Townhouse,9405000.0
+1060,2,2,6,Coastal,Apartment,10304000.0
+2473,1,2,11,City Center,Townhouse,19882500.0
+3019,5,2,15,Rural,Penthouse,13396000.0
+2860,4,2,15,City Center,Townhouse,23625000.0
+4513,2,3,42,City Center,Villa,35242500.0
+2419,1,4,35,Suburbs,Townhouse,14349500.000000002
+1120,3,1,12,Rural,Apartment,5384000.0
+2142,4,4,6,City Center,Villa,18825000.0
+3176,2,3,35,Downtown,Villa,30384000.0
+3632,5,2,46,City Center,Apartment,29250000.0
+3624,1,3,8,Downtown,Penthouse,34542000.0
+2794,2,4,31,Suburbs,Villa,16676000.000000002
+3758,5,1,10,City Center,Penthouse,30510000.0
+2838,2,3,7,Coastal,Villa,24752000.0
+4290,4,1,32,Suburbs,Villa,24838000.000000004
+4477,4,3,22,Downtown,Penthouse,43047000.0
+1918,4,1,24,Suburbs,Villa,11880000.000000002
+2404,1,1,7,City Center,Penthouse,19200000.0
+4827,4,2,44,Rural,Apartment,20236000.0
+1035,5,1,21,Rural,Penthouse,5292000.0
+2769,2,2,3,Downtown,Apartment,27027000.0
+2708,3,4,39,Downtown,Villa,26730000.0
+1175,5,4,2,Rural,Penthouse,6364000.0
+4330,5,2,28,Downtown,Villa,41706000.0
+3435,4,2,40,Suburbs,Penthouse,20212500.0
+2370,1,3,28,Coastal,Apartment,20352000.0
+3360,2,3,33,Coastal,Apartment,28512000.0
+4191,1,3,33,Suburbs,Penthouse,23952500.000000004
+3765,2,4,27,Coastal,Apartment,32088000.0
+4443,2,3,12,City Center,Villa,35167500.0
+4650,1,1,14,Suburbs,Villa,26356000.000000004
+1672,5,1,22,Downtown,Townhouse,17622000.0
+2052,2,3,43,Suburbs,Apartment,12298000.000000002
+2114,1,1,25,Rural,Villa,8936000.0
+3698,2,4,3,Downtown,Penthouse,35928000.0
+877,3,1,25,Rural,Apartment,4308000.0
+3421,5,4,39,Downtown,Villa,33867000.0
+1400,4,2,8,Coastal,Apartment,13632000.0
+1865,2,2,4,Suburbs,Penthouse,11533500.0
+2936,3,2,31,City Center,Villa,23655000.0
+3249,4,2,19,Downtown,Townhouse,31779000.0
+3143,4,1,49,Downtown,Townhouse,30015000.0
+2663,2,3,10,Rural,Apartment,11652000.0
+2118,1,1,14,Coastal,Penthouse,18080000.0
+4397,2,4,31,Rural,Villa,18540000.0
+4562,3,1,27,Rural,Penthouse,19032000.0
+2990,4,1,21,Coastal,Villa,25904000.0
+1792,2,4,40,City Center,Apartment,15090000.0
+3512,1,2,16,Rural,Villa,14720000.0
+2992,2,2,25,Rural,Penthouse,12728000.0
+2048,5,2,43,Downtown,Penthouse,20898000.0
+3854,1,3,6,Coastal,Apartment,32576000.0
+4833,3,4,41,Suburbs,Penthouse,28000500.000000004
+2797,4,4,25,City Center,Villa,23452500.0
+4487,2,1,24,City Center,Apartment,34867500.0
+2951,1,3,9,Coastal,Villa,25304000.0
+4818,5,2,44,Downtown,Penthouse,45810000.0
+3910,1,3,18,Downtown,Apartment,36936000.0
+2770,5,4,10,Coastal,Villa,25360000.0
+997,3,4,12,Downtown,Penthouse,11817000.0
+3426,4,1,7,City Center,Penthouse,27765000.0
+2002,3,1,39,City Center,Townhouse,16305000.0
+2835,2,4,3,Suburbs,Penthouse,17209500.0
+1277,1,2,46,Coastal,Villa,11080000.0
+2054,5,2,30,Rural,Apartment,9416000.0
+1722,5,3,27,Rural,Townhouse,8232000.0
+1219,1,4,10,Suburbs,Penthouse,8024500.000000001
+3004,1,4,42,Suburbs,Penthouse,17490000.0
+3397,2,2,0,Downtown,Penthouse,32733000.0
+1920,3,2,48,Suburbs,Villa,11572000.000000002
+3868,5,4,46,Suburbs,Townhouse,23078000.000000004
+1750,2,1,37,Rural,Villa,7544000.0
+3136,3,4,23,Downtown,Townhouse,30870000.0
+3043,2,4,46,Suburbs,Apartment,17880500.0
+3445,5,2,30,Suburbs,Villa,20597500.0
+2657,1,2,40,Downtown,Villa,24993000.0
+2665,1,1,45,Coastal,Apartment,21960000.0
+3712,3,1,49,Downtown,Townhouse,34776000.0
+3653,4,3,25,Rural,Penthouse,15812000.0
+4028,3,4,48,Coastal,Apartment,34176000.0
+4519,4,2,49,City Center,Penthouse,35557500.0
+4028,2,1,4,Downtown,Penthouse,38070000.0
+3171,2,3,19,Rural,Apartment,13612000.0
+3691,5,3,40,Coastal,Townhouse,32008000.0
+4556,4,2,10,Downtown,Penthouse,43704000.0
+894,5,2,32,Suburbs,Apartment,6545000.000000001
+3474,1,3,49,Downtown,Villa,32454000.0
+2755,4,1,37,City Center,Villa,22282500.0
+1593,3,3,26,Downtown,Villa,16659000.0
+2634,1,4,33,Coastal,Apartment,22624000.0
+2916,1,4,14,Coastal,Villa,25184000.0
+4906,3,2,31,Downtown,Penthouse,46116000.0
+4125,1,1,20,Coastal,Villa,34040000.0
+3719,4,1,45,Suburbs,Villa,21554500.0
+3397,5,4,4,Downtown,Penthouse,34281000.0
+4005,1,3,5,Suburbs,Villa,23237500.000000004
+1614,4,2,37,Suburbs,Penthouse,10230000.0
+1145,2,3,21,Rural,Villa,5492000.0
+3149,4,3,17,Downtown,Penthouse,31185000.0
+1162,5,3,13,Coastal,Villa,12208000.0
+3243,4,1,9,Suburbs,Penthouse,19332500.0
+3065,3,4,45,Rural,Apartment,13260000.0
+2988,5,1,12,Downtown,Penthouse,29646000.0
+3805,2,4,30,Downtown,Villa,36405000.0
+4081,3,2,29,City Center,Villa,32272500.0
+1784,4,2,2,City Center,Townhouse,15750000.0
+2439,5,3,29,Suburbs,Penthouse,15240500.000000002
+1627,2,4,5,City Center,Apartment,14377500.0
+3530,3,4,28,Suburbs,Penthouse,20977000.0
+4331,2,4,7,Coastal,Penthouse,36936000.0
+3735,4,3,43,Suburbs,Apartment,21994500.0
+4676,2,3,44,City Center,Penthouse,36435000.0
+926,1,2,42,Coastal,Apartment,8336000.0
+3977,3,1,43,City Center,Apartment,31057500.0
+3856,2,4,32,Suburbs,Penthouse,22506000.0
+1403,4,4,16,Rural,Penthouse,7004000.0
+4249,4,1,47,Downtown,Villa,40005000.0
+4946,2,4,10,City Center,Villa,39195000.0
+4333,4,3,12,Suburbs,Townhouse,25624500.000000004
+4167,5,3,49,Coastal,Townhouse,35672000.0
+4168,5,4,10,City Center,Penthouse,34260000.0
+4597,5,3,30,City Center,Apartment,36952500.0
+2592,1,3,27,Downtown,Townhouse,24912000.0
+3661,2,4,43,Suburbs,Penthouse,21312500.0
+4276,1,2,5,Rural,Townhouse,17864000.0
+4217,4,1,40,Coastal,Apartment,35416000.0
+2445,1,3,15,Suburbs,Penthouse,14547500.000000002
+2005,4,2,3,Coastal,Apartment,18552000.0
+3830,4,3,34,City Center,Penthouse,30840000.0
+3672,3,3,47,Downtown,Townhouse,34992000.0
+3872,5,1,25,Downtown,Villa,37368000.0
+2654,4,3,11,Rural,Townhouse,11928000.0
+4821,3,1,10,Downtown,Townhouse,45459000.0
+3508,5,1,36,City Center,Villa,28245000.0
+4302,4,1,24,Rural,Villa,18176000.0
+2132,4,2,17,Suburbs,Penthouse,13299000.000000002
+1001,1,4,18,Downtown,Penthouse,11025000.0
+4307,1,2,22,Rural,Apartment,17852000.0
+1374,5,4,37,City Center,Apartment,12900000.0
+1336,4,4,17,Coastal,Townhouse,13456000.0
+2425,2,1,25,Coastal,Villa,20680000.0
+2922,1,3,5,City Center,Apartment,23565000.0
+1185,5,1,3,City Center,Townhouse,11317500.0
+4081,4,3,43,Coastal,Villa,34760000.0
+1274,4,4,28,Rural,Penthouse,6392000.0
+1217,2,1,33,Coastal,Townhouse,10888000.0
+4400,5,3,16,City Center,Penthouse,35685000.0
+1754,4,2,42,Downtown,Apartment,17910000.0
+2005,1,3,42,Suburbs,Apartment,11830500.000000002
+4920,2,1,15,Downtown,Villa,45900000.0
+2790,5,2,1,Downtown,Townhouse,28332000.0
+4372,2,3,33,City Center,Penthouse,34320000.0
+4958,1,3,7,Coastal,Villa,41392000.0
+3513,5,3,12,Rural,Apartment,15516000.0
+3003,2,3,41,Downtown,Apartment,28719000.0
+3920,3,3,7,Coastal,Townhouse,33728000.0
+1766,1,2,29,Rural,Penthouse,7632000.0
+4232,1,4,31,Downtown,Townhouse,39870000.0
+1488,1,2,35,Rural,Penthouse,6472000.0
+4501,3,2,46,Coastal,Penthouse,37512000.0
+1141,3,2,29,Suburbs,Townhouse,7496500.000000001
+2524,4,4,0,Coastal,Villa,23232000.0
+2592,2,1,42,City Center,Townhouse,20385000.0
+2559,4,4,38,Rural,Townhouse,11452000.0
+4012,2,2,16,Suburbs,Apartment,23210000.000000004
+1789,3,3,19,Rural,Apartment,8244000.0
+3062,3,3,23,Rural,Townhouse,13304000.0
+3282,4,2,49,Downtown,Townhouse,31536000.0
+1751,5,3,21,City Center,Apartment,15742500.0
+1522,4,2,28,Rural,Penthouse,7144000.0
+4189,2,3,21,Coastal,Townhouse,35336000.0
+2879,4,4,43,Coastal,Villa,25384000.0
+3517,1,1,8,Downtown,Villa,33039000.0
+3132,2,1,36,City Center,Villa,24525000.0
+4176,2,4,9,City Center,Townhouse,33435000.0
+2300,5,4,35,Coastal,Penthouse,21200000.0
+1085,3,2,36,Suburbs,Penthouse,7111500.000000001
+4295,2,2,27,Downtown,Apartment,40329000.0
+2865,3,2,27,Downtown,Townhouse,27819000.0
+1568,4,3,41,Coastal,Penthouse,14688000.0
+3857,1,2,42,Coastal,Townhouse,31784000.0
+2961,5,4,20,Suburbs,Apartment,18375500.0
+4093,3,1,23,Suburbs,Apartment,23633500.000000004
+1746,2,3,41,City Center,Apartment,14505000.0
+4135,3,2,39,Downtown,Villa,39033000.0
+4950,2,3,1,Downtown,Townhouse,46962000.0
+2281,3,3,7,Coastal,Apartment,20616000.0
+2701,2,2,47,City Center,Townhouse,21352500.0
+4251,4,3,26,Downtown,Villa,40941000.0
+4864,2,1,21,City Center,Villa,37740000.0
+854,2,4,36,City Center,Apartment,8115000.0
+2623,1,4,26,Coastal,Apartment,22648000.0
+4262,2,1,28,City Center,Penthouse,33120000.0
+3879,1,3,2,Suburbs,Townhouse,22577500.0
+1632,5,2,43,Suburbs,Apartment,10483000.0
+3606,1,3,12,Rural,Penthouse,15248000.0
+3290,4,1,44,Coastal,Townhouse,27936000.0
+1127,1,3,9,Rural,Apartment,5356000.0
+4110,5,4,35,Suburbs,Penthouse,24530000.000000004
+4100,4,3,8,Rural,Penthouse,17736000.0
+4475,3,1,26,Coastal,Townhouse,37384000.0
+3854,3,4,33,Coastal,Penthouse,33024000.0
+2943,1,3,0,City Center,Townhouse,23797500.0
+2111,1,3,31,Downtown,Townhouse,20511000.0
+3991,5,4,24,City Center,Townhouse,32722500.0
+3338,5,2,28,Coastal,Villa,29136000.0
+4783,2,4,6,Suburbs,Penthouse,27890500.000000004
+964,5,2,48,Suburbs,Townhouse,6754000.000000001
+1622,2,1,2,City Center,Apartment,13710000.0
+1743,4,1,19,Coastal,Villa,15960000.0
+1574,1,4,19,Suburbs,Villa,9878000.0
+2998,4,4,29,Coastal,Penthouse,26560000.0
+3956,5,1,34,Suburbs,Townhouse,23199000.000000004
+4495,4,2,34,Coastal,Penthouse,37976000.0
+4252,4,1,48,Rural,Villa,17784000.0
+1714,4,4,38,Coastal,Townhouse,16144000.0
+2108,5,1,26,Coastal,Apartment,19088000.0
+4977,4,4,25,City Center,Townhouse,39802500.0
+1313,2,4,13,Rural,Villa,6348000.0
+2720,5,1,16,Downtown,Apartment,27162000.0
+4394,4,2,17,City Center,Townhouse,35100000.0
+2209,5,3,44,Downtown,Apartment,22599000.0
+3990,3,1,28,Suburbs,Apartment,23012000.0
+2355,2,3,19,Downtown,Villa,23283000.0
+1604,4,1,26,Coastal,Apartment,14736000.0
+2079,3,3,17,Downtown,Penthouse,21195000.0
+4377,3,2,3,City Center,Villa,34882500.0
+3701,5,2,0,City Center,Penthouse,30457500.0
+2187,3,1,49,Downtown,Apartment,21051000.0
+3561,2,4,0,City Center,Penthouse,28957500.0
+3479,2,3,25,City Center,Townhouse,27742500.0
+2906,1,4,44,Downtown,Apartment,27702000.0
+3568,2,4,19,Rural,Townhouse,15320000.0
+4753,3,4,22,Rural,Penthouse,20196000.0
+3986,2,2,9,Suburbs,Townhouse,23144000.000000004
+4080,5,1,10,City Center,Apartment,32925000.0
+3373,1,1,40,Downtown,Townhouse,31167000.0
+3399,3,2,40,City Center,Penthouse,26992500.0
+4833,1,2,4,Coastal,Penthouse,40200000.0
+1036,3,1,0,City Center,Penthouse,9645000.0
+2104,5,4,16,City Center,Apartment,18690000.0
+4230,1,3,21,Rural,Penthouse,17672000.0
+2101,4,3,33,Downtown,Apartment,21465000.0
+3341,3,3,44,City Center,Townhouse,26722500.0
+2851,4,4,40,Rural,Penthouse,12604000.0
+1241,1,1,28,Suburbs,Townhouse,7452500.000000001
+2876,4,2,3,Rural,Villa,12760000.0
+3980,4,1,4,Rural,Townhouse,17048000.0
+3457,1,4,10,Rural,Villa,14788000.0
+4598,5,2,20,City Center,Townhouse,36885000.0
+1604,4,4,34,City Center,Apartment,14370000.0
+874,4,3,11,Suburbs,Townhouse,6611000.000000001
+2975,5,3,25,Coastal,Apartment,26520000.0
+4724,4,4,18,Coastal,Apartment,40544000.0
+2889,4,2,44,Coastal,Penthouse,24968000.0
+840,4,2,6,Suburbs,Apartment,6314000.000000001
+2881,2,1,46,Coastal,Villa,23992000.0
+2422,5,3,6,Coastal,Penthouse,22400000.0
+1141,4,1,25,Rural,Penthouse,5524000.0
+4852,5,1,39,City Center,Townhouse,38280000.0
+2874,3,4,4,City Center,Apartment,24045000.0
+1445,3,4,20,Rural,Apartment,6980000.0
+1409,4,1,13,Rural,Villa,6692000.0
+1254,5,3,3,Rural,Townhouse,6552000.0
+3753,5,4,22,City Center,Townhouse,30967500.0
+2508,5,1,41,Coastal,Penthouse,22048000.0
+4272,2,1,19,Rural,Penthouse,17776000.0
+3769,3,1,14,Suburbs,Penthouse,21950500.0
+3828,5,1,49,Rural,Villa,16240000.0
+3481,5,1,44,Downtown,Villa,33507000.0
+4429,2,1,28,Rural,Penthouse,18332000.0
+3867,2,4,7,City Center,Townhouse,31147500.0
+2186,5,3,40,Rural,Villa,9984000.0
+4576,1,1,47,Downtown,Townhouse,41868000.0
+3666,5,2,18,Suburbs,Townhouse,21945000.0
+4163,5,4,47,Coastal,Apartment,35912000.0
+4924,2,4,38,Rural,Penthouse,20592000.0
+948,2,1,45,Downtown,Apartment,9612000.0
+4650,5,4,27,Downtown,Penthouse,45144000.0
+2858,5,1,45,Suburbs,Penthouse,17039000.0
+1936,5,3,26,City Center,Townhouse,17055000.0
+986,2,3,3,Rural,Penthouse,5000000.0
+3654,5,4,14,Downtown,Townhouse,36414000.0
+2050,5,4,34,Suburbs,Townhouse,13211000.000000002
+2133,4,2,36,Coastal,Penthouse,19048000.0
+4993,1,4,0,Downtown,Townhouse,47277000.0
+4950,3,2,2,Suburbs,Townhouse,28743000.000000004
+3511,1,3,46,City Center,Townhouse,27367500.0
+2585,4,3,23,City Center,Villa,21667500.0
+1550,3,1,26,Downtown,Townhouse,15732000.0
+2562,5,3,39,Downtown,Villa,25866000.0
+4720,4,2,35,Rural,Villa,19880000.0
+1281,5,4,33,Suburbs,Townhouse,8992500.0
+953,2,1,28,Downtown,Townhouse,9963000.0
