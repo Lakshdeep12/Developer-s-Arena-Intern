@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SentiPulse Pro | AI Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: radial-gradient(circle at top left, #0f172a, #020617);
+            color: #f8fafc;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-text {
+            text-shadow: 0 0 20px rgba(56, 189, 248, 0.5);
+        }
+        .sentiment-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .sentiment-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+        #result-display {
+            transition: opacity 0.5s ease;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <header class="flex justify-between items-center mb-12">
+            <div>
+                <h1 class="text-4xl font-extrabold tracking-tight glow-text text-sky-400">SentiPulse Pro</h1>
+                <p class="text-slate-400 mt-2">Advanced Neural Sentiment Analytics</p>
+            </div>
+            <div class="flex gap-4">
+                <div class="px-4 py-2 glass rounded-full flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-emerald-500">Live API</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Left Panel: Input -->
+            <div class="lg:col-span-2 space-y-8">
+                <div class="glass p-8 rounded-3xl sentiment-card">
+                    <h2 class="text-xl font-semibold mb-6 flex items-center gap-2">
+                        <svg class="w-5 h-5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                        Analyze Content
+                    </h2>
+                    <textarea id="text-input" class="w-full h-48 bg-slate-900/50 border border-slate-700 rounded-2xl p-6 text-slate-200 focus:outline-none focus:ring-2 focus:ring-sky-500/50 transition-all placeholder:text-slate-600" placeholder="Paste your text here (reviews, tweets, feedback)..."></textarea>
+                    <button onclick="analyzeSentiment()" class="mt-6 w-full bg-sky-600 hover:bg-sky-500 text-white font-bold py-4 rounded-2xl transition-all shadow-lg shadow-sky-900/20 active:scale-[0.98]">
+                        Run Neural Inference
+                    </button>
+                </div>
+
+                <!-- Prediction Results -->
+                <div id="result-container" class="hidden glass p-8 rounded-3xl">
+                    <div class="flex justify-between items-start mb-8">
+                        <h2 class="text-xl font-semibold">Inference Output</h2>
+                        <div id="latency-tag" class="text-xs text-slate-500 font-mono"></div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800">
+                            <p class="text-slate-500 text-sm mb-1 uppercase tracking-widest">Sentiment</p>
+                            <h3 id="res-label" class="text-3xl font-bold text-sky-400">-</h3>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800">
+                            <p class="text-slate-500 text-sm mb-1 uppercase tracking-widest">Confidence</p>
+                            <h3 id="res-conf" class="text-3xl font-bold text-emerald-400">-</h3>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-slate-900/40 border border-slate-800">
+                            <p class="text-slate-500 text-sm mb-1 uppercase tracking-widest">Polarity</p>
+                            <div class="w-full bg-slate-800 h-2 rounded-full mt-4">
+                                <div id="res-bar" class="h-full rounded-full bg-sky-500 transition-all duration-1000" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel: Stats -->
+            <div class="space-y-8">
+                <div class="glass p-8 rounded-3xl">
+                    <h2 class="text-xl font-semibold mb-6">Live Statistics</h2>
+                    <div class="h-64 flex items-center justify-center">
+                        <canvas id="statsChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="glass p-8 rounded-3xl bg-sky-500/5">
+                    <h2 class="text-lg font-semibold mb-4 text-sky-400">System Logs</h2>
+                    <div id="logs" class="space-y-3 text-xs font-mono text-slate-400 h-40 overflow-y-auto custom-scrollbar">
+                        <div>[SYSTEM] Awaiting input...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let myChart;
+        const ctx = document.getElementById('statsChart').getContext('2d');
+        
+        function initChart() {
+            myChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Positive', 'Neutral', 'Negative'],
+                    datasets: [{
+                        data: [0, 0, 0],
+                        backgroundColor: ['#10b981', '#f59e0b', '#ef4444'],
+                        borderWidth: 0,
+                        hoverOffset: 10
+                    }]
+                },
+                options: {
+                    cutout: '80%',
+                    plugins: { legend: { display: false } }
+                }
+            });
+        }
+
+        function log(msg) {
+            const logs = document.getElementById('logs');
+            const div = document.createElement('div');
+            div.textContent = `[${new Date().toLocaleTimeString()}] ${msg}`;
+            logs.prepend(div);
+        }
+
+        async function analyzeSentiment() {
+            const text = document.getElementById('text-input').value;
+            if (!text) return;
+
+            log("Initializing inference...");
+            const btn = document.querySelector('button');
+            btn.innerHTML = '<span class="animate-pulse">Processing...</span>';
+            btn.disabled = true;
+
+            try {
+                const response = await fetch('http://localhost:8000/predict', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ text })
+                });
+
+                const data = await response.json();
+                
+                document.getElementById('result-container').classList.remove('hidden');
+                document.getElementById('res-label').innerText = data.sentiment;
+                document.getElementById('res-conf').innerText = (data.confidence * 100).toFixed(1) + '%';
+                document.getElementById('latency-tag').innerText = `LATENCY: ${data.latency_ms.toFixed(2)}ms`;
+                
+                const bar = document.getElementById('res-bar');
+                bar.style.width = (data.confidence * 100) + '%';
+                
+                // Color coordination
+                if(data.sentiment === 'Positive') bar.className = 'h-full rounded-full bg-emerald-500';
+                else if(data.sentiment === 'Negative') bar.className = 'h-full rounded-full bg-rose-500';
+                else bar.className = 'h-full rounded-full bg-amber-500';
+
+                log(`Success: Detected ${data.sentiment}`);
+                
+                // Update Chart
+                const idx = data.sentiment === 'Positive' ? 0 : (data.sentiment === 'Neutral' ? 1 : 2);
+                myChart.data.datasets[0].data[idx]++;
+                myChart.update();
+
+            } catch (err) {
+                log("Error: " + err.message);
+                alert("Failed to connect to API. Is the server running?");
+            } finally {
+                btn.innerText = 'Run Neural Inference';
+                btn.disabled = false;
+            }
+        }
+
+        initChart();
+    </script>
+</body>
+</html>
